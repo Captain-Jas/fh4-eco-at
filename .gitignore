@@ -1,0 +1,20 @@
+# ---- runtime files (created automatically, machine specific) ----
+AutoLearning.ini
+drive_active.bin
+*.bin
+*.log
+
+# ---- compiler output ----
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.res
+src/fh4-autobox.exe
+
+# ---- editor / OS ----
+.vs/
+*.user
+Thumbs.db
+desktop.ini

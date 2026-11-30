@@ -1,0 +1,11 @@
+# 统一行尾，避免 Windows 下反复出现 CRLF 变更
+* text=auto eol=lf
+
+# Windows 批处理必须是 CRLF，否则 cmd 可能解析出错
+*.bat text eol=crlf
+
+# 二进制文件不要做行尾转换
+*.exe binary
+*.bin binary
+*.png binary
+*.zip binary
