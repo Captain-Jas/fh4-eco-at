@@ -574,3 +574,7 @@ Copyright (C) 2026 **Captain-Jas**
 轻量跑车（Alpine A110）
 
 `EngineMaxRpm` 从 6000 到 10000，断油点从 87.6% 到 99.7%，全部正常工作。
+
+## 特别鸣谢
+
+DeepSeek v4.1 Flash
