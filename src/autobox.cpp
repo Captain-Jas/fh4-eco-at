@@ -1857,7 +1857,11 @@ int main(int argc, char** argv) {
 
     sockaddr_in addr = {};
     addr.sin_family = AF_INET;
-    addr.sin_addr.s_addr = htonl(INADDR_ANY);
+    // Loopback only. The game is configured to send Data Out to 127.0.0.1, so
+    // there is no reason to listen on every interface. Binding to ANY would let
+    // anything on the LAN poke a socket that synthesises key presses, and would
+    // also make Windows Firewall ask the user for network permission.
+    addr.sin_addr.s_addr = htonl(INADDR_LOOPBACK);
     addr.sin_port = htons((u_short)cfg.port);
 
     if (bind(sock, (sockaddr*)&addr, sizeof(addr)) == SOCKET_ERROR) {
